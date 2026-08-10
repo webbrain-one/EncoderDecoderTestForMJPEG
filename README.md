@@ -1,8 +1,10 @@
+
+
 # EncoderDecoderTestForMJPEG
 
 ## Purpose
 
-This is a test application for JPEG/M-JPEG throug `MediaCodec`. This could also be a good tutorial of how to using
+This is a test application for JPEG/M-JPEG through `MediaCodec`. This could also be a good tutorial of how to using
 `MediaCodec` `API` on Android.
 
 ## Requisites
@@ -68,7 +70,3 @@ You will see a *PASS* if the test complete successfully. And 10 output frames in
 ~~5 . Code revise needed.~~
 
 6 . Should handle Java `FileOutputStream`/`FileInputStream` nicely.
-
-
-
-
